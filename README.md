@@ -1,0 +1,1 @@
+# queue_message_adapter
